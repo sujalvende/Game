@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en" data-type="software">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f2f0e8" />
+    <meta name="description" content="A little logic. A lot of luck. Play Number Club, the number guessing game." />
+    <meta name="page-type" content="software" />
+    <meta name="site-kind" content="gaming" />
+    <title>Number Club — A little logic. A lot of luck.</title>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <div class="site-wrap">
+      <div class="page-grain" aria-hidden="true"></div>
+      <header class="site-header">
+        <a class="brand" href="#top" data-action="home" aria-label="Number Club home">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="brand-name">number<span>club</span><sup>®</sup></span>
+        </a>
+        <div class="header-meta"><span class="live-dot"></span> A SMALL GAME FOR A SHARP MIND</div>
+        <div class="header-actions">
+          <div class="score-pill" aria-label="Total score"><span class="score-star">✳</span><span id="total-score">0</span><small>PTS</small></div>
+          <button class="header-play" id="header-play" data-action="start">Play now <span aria-hidden="true">↗</span></button>
+        </div>
+      </header>
+
+      <main id="top">
+        <section class="hero-section" aria-labelledby="main-title">
+          <div class="hero-copy">
+            <div class="kicker"><span>01</span><span class="kicker-line"></span> THE NUMBER GUESSING GAME</div>
+            <h1 id="main-title">A little logic.<br /><em>A lot of luck.</em></h1>
+            <p class="hero-description">Somewhere between 1 and 100, there is a number with your name on it. You have ten chances to find it.</p>
+            <div class="hero-facts" aria-label="Game rules">
+              <div class="fact"><strong>01—100</strong><span>THE RANGE</span></div>
+              <div class="fact"><strong>10</strong><span>YOUR CHANCES</span></div>
+              <div class="fact"><strong>∞</strong><span>FRESH ROUNDS</span></div>
+            </div>
+            <a class="text-link" href="#how-to-play">How to play <span aria-hidden="true">↓</span></a>
+          </div>
+
+          <div class="game-card" id="game-card" role="region" aria-label="Number guessing game" aria-live="off"></div>
+          <div class="sr-only" id="game-announcer" role="status" aria-live="polite" aria-atomic="true"></div>
+        </section>
+
+        <section class="stats-strip" aria-label="Your game statistics">
+          <div class="stats-intro"><span class="mini-label">YOUR LITTLE HALL OF FAME</span><strong>Every guess<br />counts.</strong></div>
+          <div class="stat-block"><span>GAMES PLAYED</span><strong id="games-played">00</strong><small>Rounds attempted</small></div>
+          <div class="stat-block"><span>NUMBERS FOUND</span><strong id="wins">00</strong><small>Successful rounds</small></div>
+          <div class="stat-block"><span>BEST STREAK</span><strong id="best-streak">00</strong><small>Wins in a row</small></div>
+          <div class="stat-block stat-best"><span>BEST ROUND</span><strong id="best-round">0</strong><small>Points in one round</small></div>
+        </section>
+
+        <section class="how-section" id="how-to-play" aria-labelledby="how-title">
+          <div class="how-heading">
+            <div><div class="kicker"><span>02</span><span class="kicker-line"></span> A QUICK FIELD GUIDE</div><h2 id="how-title">Three steps.<br /><em>One mystery.</em></h2></div>
+            <p>No complicated rules, no ticking clock. Just follow the clues and trust your instincts.</p>
+          </div>
+          <div class="steps-grid">
+            <article class="step-card"><span class="step-index">01 / BEGIN</span><div class="step-icon step-icon-one" aria-hidden="true">?</div><h3>Pick a number</h3><p>We secretly choose a whole number between 1 and 100. You won’t see it until the round ends.</p></article>
+            <article class="step-card"><span class="step-index">02 / DECODE</span><div class="step-icon step-icon-two" aria-hidden="true">↑↓</div><h3>Follow the clues</h3><p>Every guess tells you whether the hidden number is higher or lower. Use each clue wisely.</p></article>
+            <article class="step-card"><span class="step-index">03 / SOLVE</span><div class="step-icon step-icon-three" aria-hidden="true">✳</div><h3>Find the answer</h3><p>Get it right in ten attempts or fewer to win points. The fewer guesses you need, the bigger the reward.</p></article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <a class="brand footer-brand" href="#top" data-action="home" aria-label="Number Club home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="brand-name">number<span>club</span><sup>®</sup></span></a>
+        <span>MADE FOR THE CURIOUS. PLAYED BY EVERYONE.</span>
+        <a href="#top" class="back-top">BACK TO TOP ↑</a>
+      </footer>
+    </div>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>
